@@ -12,3 +12,24 @@ videorag/__pycache__/
 ehthumbs.db
 Thumbs.db
 Desktop.ini
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Video files and directories
+movies/
+
+# Large ML models and libraries (downloaded from internet)
+faster-distil-whisper-large-v3/
+MiniCPM-V-2_6-int4/
+ImageBind/
+.checkpoints/
+videorag-workdir/
+
+# Additional model files
+*.pth
+*.safetensors
+*.bin
+model-*.safetensors
